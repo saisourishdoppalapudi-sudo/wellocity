@@ -1,0 +1,19 @@
+project_id = "qyfmjjvojbbpjjmdvnlf"
+
+[functions.request-otp]
+verify_jwt = false
+
+[functions.verify-otp]
+verify_jwt = false
+
+[functions.update-password]
+verify_jwt = false
+
+[functions.generate-plan]
+verify_jwt = false
+
+[functions.health-chat]
+verify_jwt = false
+
+[functions.phase-recommendations]
+verify_jwt = false
